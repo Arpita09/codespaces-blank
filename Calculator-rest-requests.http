@@ -1,0 +1,14 @@
+# REST Add Request
+GET http://localhost:8080/calculator/add?intA=5&intB=3
+
+###
+# REST Subtract Request
+GET http://localhost:8080/calculator/subtract?intA=10&intB=4
+
+###
+# REST Multiply Request
+GET http://localhost:8080/calculator/multiply?intA=6&intB=7
+
+###
+# REST Divide Request
+GET http://localhost:8080/calculator/divide?intA=20&intB=5

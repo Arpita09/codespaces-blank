@@ -1,0 +1,58 @@
+# SOAP Add Request
+POST http://www.dneonline.com/calculator.asmx
+Content-Type: text/xml; charset=utf-8
+SOAPAction: "http://tempuri.org/Add"
+
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+  <soap:Body>
+    <Add xmlns="http://tempuri.org/">
+      <intA>5</intA>
+      <intB>3</intB>
+    </Add>
+  </soap:Body>
+</soap:Envelope>
+
+###
+# SOAP Subtract Request
+POST http://www.dneonline.com/calculator.asmx
+Content-Type: text/xml; charset=utf-8
+SOAPAction: "http://tempuri.org/Subtract"
+
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+  <soap:Body>
+    <Subtract xmlns="http://tempuri.org/">
+      <intA>10</intA>
+      <intB>4</intB>
+    </Subtract>
+  </soap:Body>
+</soap:Envelope>
+
+###
+# SOAP Multiply Request
+POST http://www.dneonline.com/calculator.asmx
+Content-Type: text/xml; charset=utf-8
+SOAPAction: "http://tempuri.org/Multiply"
+
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+  <soap:Body>
+    <Multiply xmlns="http://tempuri.org/">
+      <intA>6</intA>
+      <intB>7</intB>
+    </Multiply>
+  </soap:Body>
+</soap:Envelope>
+
+###
+# SOAP Divide Request
+POST http://www.dneonline.com/calculator.asmx
+Content-Type: text/xml; charset=utf-8
+SOAPAction: "http://tempuri.org/Divide"
+
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
+  <soap:Body>
+    <Divide xmlns="http://tempuri.org/">
+      <intA>20</intA>
+      <intB>5</intB>
+    </Divide>
+  </soap:Body>
+</soap:Envelope>
